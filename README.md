@@ -10,7 +10,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=39D353&vCenter=true&width=410&height=56&lines=I+find+attacks+hidden+in+system+logs;I+flag+Android+malware+with+ML+%2B+LLMs;Graph+neural+networks+for+security;Open+to+internships+for+summer+2027" alt="I find attacks hidden in system logs. I flag Android malware with ML and LLMs. Open to internships for summer 2027." />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=39D353&vCenter=true&width=410&height=56&lines=I+find+attacks+in+system+logs;I+flag+Android+malware+with+AI;Graph+neural+nets+for+security;Open+to+internships%2C+summer+2027" alt="I find attacks in system logs. I flag Android malware with AI. Graph neural nets for security. Open to internships, summer 2027." />
     </td>
     <td>
       <img src="https://skillicons.dev/icons?i=python,java,js,pytorch,sklearn,flask,fastapi,postgres,mysql,git,linux,aws&perline=6" alt="Python, Java, JavaScript, PyTorch, scikit-learn, Flask, FastAPI, PostgreSQL, MySQL, Git, Linux, AWS" />
